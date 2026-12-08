@@ -1,0 +1,17 @@
+{
+  "installments": 0,
+  "pages": 0,
+  "accepted_words": 0,
+  "discarded_words": 0,
+  "rejected_submissions": 0,
+  "missed_days": 0,
+  "attempts_histogram": {},
+  "first_attempt_acceptance": null,
+  "average_attempts": null,
+  "average_score": null,
+  "api_requests": 0,
+  "api_failures": 0,
+  "tokens": {},
+  "human_edits": 0,
+  "technical_interventions": []
+}

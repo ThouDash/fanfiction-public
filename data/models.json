@@ -1,0 +1,9 @@
+[
+  {
+    "from_installment": 0,
+    "writer_model": "gemini-3.8-flash",
+    "evaluator_model": "gemini-4-hydrogen",
+    "recorded_at": null,
+    "reason": "Initial model configuration"
+  }
+]
