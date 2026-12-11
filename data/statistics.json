@@ -9,9 +9,16 @@
   "first_attempt_acceptance": null,
   "average_attempts": null,
   "average_score": null,
-  "api_requests": 0,
+  "api_requests": 15,
   "api_failures": 0,
-  "tokens": {},
+  "tokens": {
+    "total_cached_tokens": 66806,
+    "total_input_tokens": 227276,
+    "total_output_tokens": 8392,
+    "total_thought_tokens": 8219,
+    "total_tokens": 243887,
+    "total_tool_use_tokens": 0
+  },
   "human_edits": 0,
   "technical_interventions": []
 }
