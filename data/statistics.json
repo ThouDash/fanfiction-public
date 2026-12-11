@@ -1,14 +1,16 @@
 {
-  "installments": 0,
-  "pages": 0,
-  "accepted_words": 0,
+  "installments": 1,
+  "pages": 2,
+  "accepted_words": 575,
   "discarded_words": 0,
   "rejected_submissions": 0,
   "missed_days": 0,
-  "attempts_histogram": {},
-  "first_attempt_acceptance": null,
-  "average_attempts": null,
-  "average_score": null,
+  "attempts_histogram": {
+    "1": 1
+  },
+  "first_attempt_acceptance": 1.0,
+  "average_attempts": 1.0,
+  "average_score": 8.43,
   "api_requests": 23,
   "api_failures": 0,
   "tokens": {
