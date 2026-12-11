@@ -17,3 +17,5 @@
 | R13 | Archive every rejection and evaluation in private. |
 | R14 | Public output contains approved prose and explicitly public metadata. |
 | R15 | Write original fanfiction without recreating existing episodes or fanfiction. |
+| R16 | Plan a premise, central conflict and outline with the depth, escalation, subplots and character arcs to sustain every installment of a full-length novel without padding. |
+| R17 | Established events are fixed. Accepted prose, recorded facts, timeline events, character histories, resolved threads and the established premise, central conflict and planned conclusion may be built upon but never contradicted, undone or retroactively reinterpreted. |
