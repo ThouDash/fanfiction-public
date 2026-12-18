@@ -191,3 +191,33 @@ Lisa’s fingers abruptly froze over the keypad. She swiveled slowly on her stoo
 She looked between Lincoln and Lori, her young face unusually grave.
 
 “Someone is injecting chemical solvents into the bedrock beneath our street.”
+
+## Installment 7
+
+The word hung in the damp basement chill, heavier than the lime dust settling over the concrete slab.
+
+“Solvents?” Lori repeated, her voice cracking before dropping into a sharp, disbelieving whisper. “Lis, people don’t just pump industrial chemicals under a suburban neighborhood. That’s insane. Why would anyone do that?”
+
+“The commercial rationale is elementary, though morally bankrupt,” Lisa replied, adjusting her oversized glasses with a steady knuckle. She tapped her stylus against the monitor, where the green sinusoidal waveforms continued their rhythmic, artificial dance. “Solution mining. By pumping high-pressure liquid solvents into dormant halite formations, an operator can rapidly leach out subterranean salt pillars without surface excavation. However, removing those load-bearing pillars catastrophically compromises the overburden—the limestone, clay sub-base, and residential foundations resting above.”
+
+Lincoln stared at the four-foot fracture near the dryer vent. The cold cavern draft continued to seep across his ankles, faint and steady, carrying that sharp, unnatural tang. “So the crack in our wall isn’t settling. The rock beneath the house is literally dissolving.”
+
+“Affirmative,” Lisa said. “And at the current rate of harmonic degradation, the structural integrity of Gallery Four will experience accelerating structural failure. The crescent cavity beneath Neighbor Grouse’s curb is merely the leading edge of a broader subsidence perimeter.”
+
+Lori pressed her knuckles against her forehead, pacing two tight steps across the concrete. “And Grouse is upstairs right now on the phone with Public Works. Lincoln, if city crews show up with backhoes and transit levels, they aren’t going to run chemical assays on the air. They’re going to see a collapsed curb, walk up the driveways, and start inspecting houses. If an inspector comes down those stairs and sees that wall—”
+
+“They’ll red-tag us,” Lincoln finished grimly. The knot in his stomach tightened. “Dad’s up there making marinara because he knows a foundation repair would wipe out Lynn’s Table. If the city condemns the house, we don’t get thirty days of denial. We get thirty days to pack our bags and scatter.”
+
+Lori stopped pacing. Her blue eyes fixed on Lincoln, bright with protective fury and a quiet, mounting panic. “Then we can’t let City Hall handle this blind. We need irrefutable proof of what’s happening down there before some bureaucrat slaps a condemnation notice on our front door. If we can prove someone is actively destroying the ground, the city has to go after them instead of evicting us.”
+
+“To produce legally defensible empirical documentation,” Lisa noted, swiveling on her stool to face them, “we require uncompromised subterranean samples—specifically fluid effluent from Gallery Four and physical telemetry of the primary injection source.”
+
+“We can’t climb down through Grouse’s driveway,” Lincoln said, shaking his head. “It’s twenty-six feet straight down into flooded rock, right in broad daylight under his front window. The minute we dropped a ladder, Grouse would have the police here before lunch.”
+
+“Then how do we reach Gallery Four without using the street breach?” Lori demanded, crossing her arms. “All the old mine entrances were sealed before we were born.”
+
+Lincoln looked toward the ceiling joists, listening to the heavy thump of boots overhead. Not Lynn Senior’s hurried pace in the kitchen, but a rhythmic scraping near the outer foundation sill.
+
+A slow, determined spark ignited behind Lincoln’s eyes. “The mine shafts are sealed. But the storm culverts aren’t. And we know someone who practically lives in the city runoff pipes.”
+
+Lori blinked, then exhaled a ragged breath as realization dawned. “Lana.”
