@@ -221,3 +221,35 @@ Lincoln looked toward the ceiling joists, listening to the heavy thump of boots 
 A slow, determined spark ignited behind Lincoln’s eyes. “The mine shafts are sealed. But the storm culverts aren’t. And we know someone who practically lives in the city runoff pipes.”
 
 Lori blinked, then exhaled a ragged breath as realization dawned. “Lana.”
+
+## Installment 8
+
+Lincoln climbed the wooden rungs of an old stepladder tucked beneath the floor joists. Pushing aside a veil of cobwebs and powdered lime, he popped the brass latch on the cellar’s narrow hopper window and shoved the pane outward.
+
+A blast of ninety-six-degree air hit him like an open furnace.
+
+Crouched in the narrow dirt trench between the withered hydrangeas and the concrete foundation footing was Lana. Her red baseball cap was turned backward over sweat-matted blond hair, a thick stripe of dark axle grease smeared across the bridge of her freckled nose. She gripped a heavy ten-inch pipe wrench in one calloused, dirt-caked hand, using the flat of the handle to probe the mortar line.
+
+“Lana,” Lincoln whispered harshly through the open frame.
+
+Lana didn’t flinch. She tapped the steel handle against the foundation sill, listening to the hollow click before squinting down into the basement opening.
+
+“You felt that jolt, right?” she asked, her gravelly voice hushed but entirely steady. “House dropped a quarter-inch on the north corner. Sheared the copper downspout bracket clean off the cedar siding. Mortar’s crumbling like dry cornbread.”
+
+Lori stepped up beside the ladder, peering through the gap into the sweltering side yard. “Lana, it’s worse than settling. The curb by Mr. Grouse’s driveway just dropped into an empty cavern. Lisa says someone is pumping industrial solvents into Gallery Four to dissolve the salt bedrock.”
+
+Lana’s grip tightened on the wrench until her knuckles went pale under the grime. Her jaw set with fierce, protective indignation. “Solvents? Into the ground?”
+
+“We need proof,” Lincoln said, leaning closer to the sill. “Lisa needs fluid samples from Gallery Four before Public Works condemns the block. The street hole is right under Grouse’s window, but you know the runoff network better than anyone in Royal Woods. Do the storm culverts reach the old mine chambers?”
+
+Lana dropped to her haunches, wiping a slick of sweat and soil from her forehead with her forearm. Her brow furrowed, a grim shadow crossing her usually energetic features.
+
+“They do,” Lana said quietly, casting a guarded look toward Grouse’s property line. “The Franklin storm line drains east into the old overflow weir beneath Royal Woods Park. In the seventies, the township tied the deep runoff pipes directly into the salt company’s ventilation shafts to shed floodwater.” She hesitated, biting her lower lip. “Lincoln... I was down by the park culverts two weeks ago looking for mudpuppies. The water didn’t smell like storm mud. It smelled like burnt batteries and rotten eggs. I found dead perch, and the salamanders were turned chalk-white. Bleached completely dead.”
+
+Lori pressed a hand to her mouth, her eyes widening in horror. “Bleached?”
+
+“Chemical surfactant toxicity,” Lisa’s flat voice drifted up from the base of the stepladder. “Consistent with high-concentration hydrocarbon lixiviants.”
+
+“If someone’s poisoning the water table and cracking our house, they’re paying for it,” Lana growled, jabbing her wrench toward the ground. “I can get us into the culvert trunk. But the city welded heavy iron bars over the weir intake after the spring thaw. We can’t just crawl in without pry bars, hip waders, and bolt cutters.”
+
+“Then we get them,” Lincoln said resolutely. “Before City Hall shows up.”
