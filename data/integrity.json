@@ -219,5 +219,22 @@
       26
     ],
     "previous_installment_hash": "17d932561661286504a58f5a25942979f5b9477230013152f58fef109886a906"
+  },
+  {
+    "installment": 14,
+    "accepted_at": "2026-12-27T20:56:15+00:00",
+    "writer_model": "gemini-3.8-flash",
+    "evaluator_model": "gemini-4-hydrogen",
+    "word_count": 563,
+    "attempts": 1,
+    "score": 8.62,
+    "sha256": "f81def1b9445432d08646ae60cc12f39f5147df8759962f03917eaed7211d40f",
+    "agent": "antigravity-preview-09-2026",
+    "filename": "installments/0014.md",
+    "pages": [
+      27,
+      28
+    ],
+    "previous_installment_hash": "dada6d8469077cc5feb2aca4a43f69ffe495c55221e2b8f9b71cb08de293aa9b"
   }
 ]
