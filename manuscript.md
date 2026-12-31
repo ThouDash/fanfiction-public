@@ -468,3 +468,41 @@ Lincoln looked at his sisters. The panic that had gripped him on the front porch
 “Consider the trajectory mapped,” Lisa stated.
 
 Lincoln nodded grimly. “Then we go to work.”
+
+## Installment 17
+
+Lori tapped the glass of her phone, switching the call to speaker as it rang twice before Clyde picked up.
+
+“Lincoln? Lori?” Clyde’s voice crackled through the small speaker, laced with anxious tension. “I saw the Public Works truck turning onto Franklin from my dad's car. What happened? Did they inspect the street?”
+
+“Worse,” Lori said, her thumb running nervously along the seam of her jeans. “Commissioner Crowley came personally. He slapped an emergency Chapter Fourteen condemnation notice right on our front porch column. We have thirty days, Clyde.”
+
+A sharp gasp hissed over the line, followed by the hurried clatter of a keyboard. “A red tag? But... that’s catastrophic! Lynn’s Table—Lincoln, the equity—”
+
+“Dad’s upstairs falling apart,” Lincoln cut in, leaning over the phone on Lisa’s metal workbench. “The bank can call his note by Friday if the county registers the placard. Did you get into the county property records?”
+
+“I’m logged into the county GIS portal right now,” Clyde replied, his typing accelerating into a steady, frantic rhythm. “I pulled parcel 04-882, the old Morton rail spur at Pine Ridge. Lincoln, it’s bizarre. The transfer yard sat in municipal tax receivership for twenty-two years. But eighteen months ago, it was quietly auctioned off in a closed-bid sale.”
+
+“Who bought it?” Lincoln asked.
+
+“A Delaware entity called Oakhaven Capital Holdings,” Clyde said, his voice tightening. “No local board members, just a corporate agent in Wilmington. But that’s not the crazy part. To reactivate industrial rail spurs, you need a sixty-day public review by the county board of commissioners. But Oakhaven received a categorical exemption under an emergency infrastructure waiver.”
+
+Lori’s breath caught. “Signed by who?”
+
+“Alden Crowley,” Clyde said. “Single signature. He authorized high-pressure drainage access to the abandoned deep wells without a single environmental impact report.”
+
+Beside them, Lana leaned across Lisa’s drafting table, dragging a calloused, grease-stained finger along a yellowed subterranean schematic. “Look here. The old Morton wellheads weren't sealed with cement. They only capped them with cast-iron flanged plugs back in seventy-four.”
+
+“Precisely,” Lisa said, peering through her thick lenses as she cross-referenced the county drainage overlay with her acoustic triangulation data. “The transfer yard sits directly above borehole sixteen. According to municipal utility records, a six-inch high-pressure steel brine conduit connects that borehole straight southwest through the dolomite cap into the vaulted roof of Gallery Four.”
+
+“So whoever Oakhaven is,” Lana said, her brow furrowing, “they hooked their positive-displacement pump right onto borehole sixteen. They’re shooting that chemical sludge down the pipe like a pressure washer into the salt pillars.”
+
+Lincoln stared at the intersecting red lines on Lisa’s map. “Lisa, how much time do the pillars under our street actually have?”
+
+Lisa’s graphite pencil paused over the telemetry printout. “The dissolution rate is non-linear. At forty-two hertz and three hundred pounds per square inch of continuous lixiviant injection, the structural integrity of Gallery Four’s upper canopy will reach critical shear-failure in twelve to fourteen days.”
+
+Silence fell over the cellar, heavy and suffocating.
+
+“Crowley didn’t give us thirty days because that’s the law,” Lori whispered, her voice trembling with cold rage. “He gave us thirty days because he knows the house will fall down before the deadline.”
+
+Lincoln’s jaw set into stone. “Then we don't wait for Friday. We need to get eyes on that transfer yard tonight.”
