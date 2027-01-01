@@ -528,3 +528,47 @@ Lincoln exchanged a look with Lori, who gave a reluctant, measured nod. Her jaw 
 “Channel four and seven are already patched through my audio interface,” Clyde answered, his tone shifting from anxious hesitation to disciplined resolve. “I’ll log every transmission within a five-mile radius of Pine Ridge. Lincoln... be careful. If Crowley signed that waiver off the books, whoever is funding Oakhaven has a lot to lose.”
 
 “So do we,” Lincoln said quietly, glancing at the four-foot fracture in the masonry wall. “Twelve days, Clyde. We move at ten.”
+
+## Installment 19
+
+The speakerphone clicked off, leaving the cellar in breathless quiet save for the subterranean draft whispering from the foundation fracture.
+
+“Clock’s ticking,” Lori said, her voice dropping into her no-nonsense command tone. “Mom gets home in twenty minutes. Lisa, doctor the television before Dad wears a groove in the linoleum.”
+
+Lisa nodded, slipping an insulated screwdriver into her pocket. “A minor adjustment to the horizontal hold potentiometer will induce raster collapse the instant the cathode heater reaches temperature.”
+
+She hurried up the stairs, Lori following to manage the kitchen before their sisters gathered. Lincoln and Lana remained below, checking their gear under the workbench lamp. Lisa’s compact digital camera hung securely from Lincoln’s neck on a nylon strap, its telephoto lens capped. Beside the rear bulkhead doors, Lana inspected their bicycle chains with a grease-stained thumb, stowing an angle-head flashlight into her tool roll.
+
+At six sharp, tires crunched over gravel out front.
+
+Lincoln peered through the hopper window beneath the porch. Rita Loud stepped from her car, shoulders slumped with exhaustion from the dental clinic. She carried her canvas tote bag up the walkway, her gaze lifting, then freezing.
+
+The fluorescent red Chapter Fourteen placard burned against the cedar column.
+
+Before Rita could touch it, the front screen door banged open. Lynn Senior stumbled out, his apron askew and face flushed a desperate crimson.
+
+“Rita! Honey, you’re home!” their father stammered, flailing his arms to block the column. “Don’t look at that! Total clerical mix-up! Bud Grouse called Public Works about his curb, and an intern transposed the parcel numbers. I spoke to the clerk’s office. It’s handled, completely handled!”
+
+Rita’s brow furrowed, eyes narrowing at the bold black lettering. “Lynn, there are municipal hazard barricades across our driveway apron,” she said, her voice dropping into the sharp, analytical tone she used when questioning clinic billing records. “You don’t red-tag a residence over a clerical error.”
+
+“Dinner’s on the table!” Lori called smoothly from the doorway. “Mom, come sit. Dad made baked ziti.”
+
+The diversion held, but only barely.
+
+Upstairs, dinner passed in fragile, stifling normalcy. Lynn Senior talked too loud, while Lori kept the younger girls occupied with summer chatter. Leni passed the garlic bread without noticing the tension, while Lynn Junior complained about canceled soccer drills. At seven, Lynn Senior reached for the living room television to catch the municipal news.
+
+The moment he twisted the power knob, the cabinet emitted a shrill squeal. The screen bloomed with jagged static, rolling into violent bars before collapsing into a thin green streak.
+
+“Gah! The tuner coils!” Lynn Senior gasped, lunging for his toolbox. “The alignment screws must have jarred loose!”
+
+For the next two hours, paternal panic channeled itself harmlessly into rabbit ears and chassis screws.
+
+By ten o'clock, silence settled over Franklin Avenue.
+
+Lincoln and Lana slipped through the rear storm doors into the humid night. Lana shouldered a canvas tool roll, wheeling her bicycle across the dark lawn toward the alley gate. Lincoln pushed his bike beside her, Lisa’s camera resting snug against his ribs beneath his orange hoodie.
+
+Behind Royal Woods Park, the rusted rails of the Michigan Central spur vanished into the dark eastern wetlands.
+
+“Clyde’s on channel four,” Lincoln whispered, buckling his helmet.
+
+Lana pushed off into the gravel, her grin sharp in the shadows. “Let’s go find borehole sixteen.”
